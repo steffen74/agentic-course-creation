@@ -35,9 +35,13 @@ Course material fails quietly: a missing step, a renamed repository or a sample 
 | Slides match the session plan and participant page (task wording, links, commands, deadlines) | Session plan, `RESOURCES.md` | automated (search) or manual |
 | Slide timing fits the plan (slides per input block vs. its minutes; a slide that asks the room questions before each click takes 4–5 minutes; each breakout or group-room round adds about 3 minutes to open, join and close, more in a hybrid room) | Session plan | manual |
 | The block minutes on the slides add up to at most the session length, and the hidden timing slide matches them | The slides’ minutes | automated (`to-slides/scripts/deck_timing.py`) |
+| Session plan blocks add up to the session length; quiz with discussion about 4 min per item, live demo twice its rehearsed time (at least 5 min if not rehearsed); setup steps in group tasks have their own minutes; one block marked to cut, never the activity its block exists for, homework before it; rechecked after every change to the plan | Session plan | automated (sum), manual (rest) |
+| Actual start time of each block noted during the session, for the retro | Session | manual |
 | No sample answer appears on a slide before the task it answers | Session plan order | manual |
+| Every in-session task uses only what learners met before it (earlier units, or an input or demo earlier in the session); no slide or note presents later homework as already seen | Session plan, video notes, `RESOURCES.md` | manual (outline) or walkthrough |
 | The slide PDF in the handbook is the current deck, without speaker notes or hidden answer slides | Deck version, `RESOURCES.md` | manual |
 | Quiz questions cover only content learners met before the session | Previous unit’s material | walkthrough or manual |
+| The listed videos teach what the tasks and the quiz rely on, without assuming material outside the course | Video notes from the transcripts | walkthrough |
 | Video notes from transcripts exist for the videos due before this session and before the next one; missing ones are named and their risk stated | Video notes (e.g. `checks/videos/week-NN.md`) | manual |
 | Quiz answers and explanations appear only in the private source and the tool’s answer settings | `RESOURCES.md` visibility column | automated (search) |
 | The quiz link on the slides and in `RESOURCES.md` opens the quiz for this unit, without signing in (anyone can respond), with the house-style title and all questions | The tool | automated for Microsoft Forms (`to-quiz/scripts/check_forms_link.py`), otherwise a private browser window |
