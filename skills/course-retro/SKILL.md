@@ -12,6 +12,8 @@ Make the next unit, the next run and the skill set better from what happened. Re
 
 Ask the instructor what happened, in one round: what went differently than planned, where learners got stuck, which questions came up more than once, which deliverables were missing. Add facts you can look up yourself (chat questions the instructor pastes, quiz results, deliverables in repositories). A recording transcript gives the clock time of each block: when nobody noted the start times, reconstruct them from it and compare with the plan. Copy anything the instructor pastes into the chat verbatim into `SIGNALS.md` first (without participant names) and confirm. Write each as an entry in `SIGNALS.md`; no names of participants.
 
+When a recording transcript or a long chat export is part of the signals, read it in a sub-agent with a fresh context when your environment supports it: it returns the block times, stuck points and repeated questions (no names), and this session keeps only those.
+
 ## 2. Explain each signal
 
 For every signal, find the cause before proposing anything. Load `assumed-knowledge`. Typical causes: a step outside the boundary, two pages that disagree, a link that changed, a persona missing from `PERSONAS.md`, a workload estimate that was too low. Then ask: **why did no check or walkthrough catch it?** That answer matters more than the fix.

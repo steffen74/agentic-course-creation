@@ -23,3 +23,5 @@ Then recommend **one** next skill, with one sentence on why, based on the first 
 | A session just took place, or learners got stuck | `/course-retro` |
 
 If the user describes a situation instead, map it to the table. When two rows apply, recommend the earlier one, except that a unit whose session is within the next seven days goes first: then recommend `/walk-through` for that unit.
+
+Add one line to the recommendation: start the skill in a **new session** when your environment allows it. Everything it needs is in the course files (canvas, plans, `DECISIONS.md`, `SIGNALS.md`, `RESOURCES.md`, video notes), and a fresh context keeps it focused; long sessions lose detail when they are summarised. Skills that ask the instructor decisions along the way (`/review-unit`, `/course-retro`, `/to-slides`, `/to-quiz`) run in the session the instructor talks to, never as a background sub-agent.

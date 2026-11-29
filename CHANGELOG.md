@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Fresh contexts: `/ask-course` recommends starting each skill in a new session (the course files hold the state; interactive skills stay in the session the instructor talks to). Reading-heavy parts run in sub-agents and return summaries: video notes in `/review-unit`, `/to-quiz` and `/to-slides`, recording transcripts in `/course-retro`. Feedback from a real course: a weeks-long session lost detail in summaries.
+
 - New terms are explained where learners first meet them: a new typical gap in `assumed-knowledge`, a question in `/walk-through`, a build rule in `/to-slides` and a check in `course-checks`. Feedback from a real course: “experiment card 1” appeared on a page and four slides, explained only in optional self-study.
 
 - `/review-unit`, `/to-quiz` and `/to-slides` check first that video notes from transcripts exist for the videos due before this session and before the next one; missing notes or unreadable transcripts are named, the instructor is asked for access, and work without them states the risk. `course-checks` lists it. Feedback from a real course.
