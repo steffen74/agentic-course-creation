@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.4.0 (2026-11-30)
+
+- Timing from course retros: a quiz with discussion takes about 4 minutes per item, a live demo twice its rehearsed time (at least 5 minutes if never rehearsed), setup steps in group tasks get their own minutes, the block to cut is never the activity its block exists for and comes after the homework; actual start times are noted for the retro (`/to-slides`, `/draft-unit`, `course-checks`).
+- Video transcripts, not titles: `/walk-through` builds the learner's knowledge from video notes written from transcripts and asks the instructor for access to unreadable ones; `/draft-unit` chooses videos from their transcripts; `/to-quiz` uses the notes. New typical gaps in `assumed-knowledge`: videos that only review a concept from a course learners never took, or show the tool in another interface.
+- `/to-slides` checks that every in-session task uses only what learners met before it, and that the slides name what each task needs.
+- `/ask-course` and `/walk-through`: within seven days of a session, quiz and slides come before the walkthrough, which cannot walk in-session tasks without them.
+
 - Fresh contexts: `/ask-course` recommends starting each skill in a new session (the course files hold the state; interactive skills stay in the session the instructor talks to). Reading-heavy parts run in sub-agents and return summaries: video notes in `/review-unit`, `/to-quiz` and `/to-slides`, recording transcripts in `/course-retro`. Feedback from a real course: a weeks-long session lost detail in summaries.
 
 - New terms are explained where learners first meet them: a new typical gap in `assumed-knowledge`, a question in `/walk-through`, a build rule in `/to-slides` and a check in `course-checks`. Feedback from a real course: “experiment card 1” appeared on a page and four slides, explained only in optional self-study.

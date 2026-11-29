@@ -12,6 +12,14 @@ One entry per decision, newest first. People decide; the agent proposes and reco
 - **Canvas:** block(s) affected
 -->
 
+## 2026-11-30: Release 0.4.0 without a new dry run
+
+- **Context:** The changes since 0.3.0 (PRs #1–#3: timing, video transcripts, deck timing script, Forms link check, video notes, new terms, fresh contexts) came from the live run of the opencampus.sh course “Introduction to Data Science and Machine Learning” (sessions 3–5). The latest dry run in `SIGNALS.md` is from 2026-11-23, older than these changes.
+- **Decision:** Release as 0.4.0 without a new dry run.
+- **Reason:** Each change was applied and used in that course's real units (week 4 and 5 reviews, decks, quizzes) before it was written into the skills; the structural checks pass.
+- **Alternatives:** a dry run first (delays the fixes for other courses; the live course is the stronger test).
+- **Canvas:** block 6 (checks)
+
 ## 2026-11-23: Self-study format, course folder and language in setup-course; release 0.3.0
 
 - **Context:** The test run on the self-study course of the Agentic Business Model Canvas (signals of 2026-11-23); the maintainer agreed to fix them before merging the recap and releasing.
