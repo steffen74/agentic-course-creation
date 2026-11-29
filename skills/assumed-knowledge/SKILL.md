@@ -32,6 +32,7 @@ Not only concepts. Gaps come at least as often from:
 - A command works only from a specific folder, and the page does not say which.
 - A tool the step depends on is free in one plan and paid in another; the page assumes the paid one.
 - A task needs a concept that is scheduled for a later unit.
+- A term from a tool or skill (an “experiment card”, a “checkpoint”, a “driver”) is used on a page or slide before anything explains it; the explanation exists only in optional material, or only appears when the tool runs. Every new term gets one plain sentence where learners first meet it.
 
 ## Red flags in class
 

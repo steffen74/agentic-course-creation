@@ -10,6 +10,8 @@ Two-axis review of one unit before learners see it. Run each axis as a separate 
 
 Inputs: the unit’s resources (from `RESOURCES.md`), `COURSE-CANVAS.md`, `PLAN.md`, `PERSONAS.md`, `DECISIONS.md`, `checks/README.md`, and the latest walkthrough report for this unit in `SIGNALS.md`.
 
+Video notes come first: for the videos due before this session (the previous unit's homework, which the quiz and the session build on) and for the videos due before the next one (this unit's homework), a note per video written from its transcript should exist (for example `checks/videos/week-NN.md`: what it teaches, what it assumes, gaps for the tasks). If notes are missing or a transcript is not readable (sign-in, paywall), say so explicitly, name the videos, and ask the instructor for access or the transcripts. Continue without them only if the instructor agrees, and then state the risk in the result: questions, slides or tasks may rest on content the video does not cover, or miss what it does. Write missing notes in a sub-agent with a fresh context when your environment supports it (one per week of videos): it reads the transcripts and returns the notes file, so the transcripts do not fill this session.
+
 ## Axis 1: Alignment
 
 Load `course-checks` and run every check that applies to a unit:

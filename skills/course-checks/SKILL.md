@@ -30,15 +30,17 @@ Course material fails quietly: a missing step, a renamed repository or a sample 
 | Setup works from scratch on each supported system | A clean machine or container per system | walkthrough or manual |
 | Sample answers match the current data | Running the code | automated |
 | Tasks name where to work (repository, folder, file) | — | walkthrough |
+| Every new term (from a tool, a skill or the course) is explained in one sentence on the required page or slide where learners first meet it, not only in optional material | List of the unit's new terms vs. its pages and slides | walkthrough or manual |
 | Paid features are marked, with the free alternative | Block 5 tool costs | manual |
 | Slides match the session plan and participant page (task wording, links, commands, deadlines) | Session plan, `RESOURCES.md` | automated (search) or manual |
-| Slide timing fits the plan (slides per input block vs. its minutes) | Session plan | manual |
+| Slide timing fits the plan (slides per input block vs. its minutes; a slide that asks the room questions before each click takes 4–5 minutes; each breakout or group-room round adds about 3 minutes to open, join and close, more in a hybrid room) | Session plan | manual |
 | The block minutes on the slides add up to at most the session length, and the hidden timing slide matches them | The slides’ minutes | automated (`to-slides/scripts/deck_timing.py`) |
 | No sample answer appears on a slide before the task it answers | Session plan order | manual |
 | The slide PDF in the handbook is the current deck, without speaker notes or hidden answer slides | Deck version, `RESOURCES.md` | manual |
 | Quiz questions cover only content learners met before the session | Previous unit’s material | walkthrough or manual |
+| Video notes from transcripts exist for the videos due before this session and before the next one; missing ones are named and their risk stated | Video notes (e.g. `checks/videos/week-NN.md`) | manual |
 | Quiz answers and explanations appear only in the private source and the tool’s answer settings | `RESOURCES.md` visibility column | automated (search) |
-| The quiz link on the slides and in `RESOURCES.md` opens the quiz for this unit | The tool | manual |
+| The quiz link on the slides and in `RESOURCES.md` opens the quiz for this unit, without signing in (anyone can respond), with the house-style title and all questions | The tool | automated for Microsoft Forms (`to-quiz/scripts/check_forms_link.py`), otherwise a private browser window |
 
 ## Where checks live
 

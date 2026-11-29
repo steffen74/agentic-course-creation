@@ -24,6 +24,8 @@ Write the answer as `- Slides: <format>, <deck location>, <outline location>, <p
 
 ## 2. Outline from the plan
 
+Video notes come first: for the videos due before this session (the previous unit's homework, which the quiz and the session build on) and for the videos due before the next one (this unit's homework), a note per video written from its transcript should exist (for example `checks/videos/week-NN.md`: what it teaches, what it assumes, gaps for the tasks). If notes are missing or a transcript is not readable (sign-in, paywall), say so explicitly, name the videos, and ask the instructor for access or the transcripts. Continue without them only if the instructor agrees, and then state the risk in the result: questions, slides or tasks may rest on content the video does not cover, or miss what it does. Write missing notes in a sub-agent with a fresh context when your environment supports it (one per week of videos): it reads the transcripts and returns the notes file, so the transcripts do not fill this session.
+
 Write the outline to its file before any slide: a timing table (plan minutes, slides and minutes per slide for each block), then one entry per block of the session plan, in its order:
 
 - **Opening**: a cover and an agenda slide with the plan’s blocks and minutes, even though the plan does not list them.
@@ -47,7 +49,8 @@ Build the deck in the settled format and template:
 - Only what the room needs at that moment of the session. Links to other units, outlooks, background and where to find things later go into the speaker notes; the homework and outlook slides are the exception, since that is their job.
 - Every link, repository name, command and deadline exactly as in its source of truth in `RESOURCES.md`.
 - Live demos get a fallback slide (a screenshot or the expected output) in case the demo fails.
-- Minutes on the slides: the first slide of each block names its minutes in its kicker (`Group work · 20 minutes`); the slides after it belong to that block. Instructors edit minutes on the slides, so once the deck exists these are the timing source; a presenter cue like a click count goes into the speaker notes, never onto the slide.
+- A term learners meet for the first time (from a tool, a skill or the course) is explained in one plain sentence on the slide where it first appears, never only in the speaker notes or on a later slide.
+- Minutes on the slides: the first slide of each block names its minutes in its kicker (`Group work · 20 minutes`); the slides after it belong to that block. Instructors edit minutes on the slides, so once the deck exists these are the timing source. Price a slide that asks the room questions at 4–5 minutes, and add about 3 minutes per breakout round; a presenter cue like a click count goes into the speaker notes, never onto the slide.
 
 ## 4. Check and hand over
 

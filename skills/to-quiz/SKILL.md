@@ -27,6 +27,8 @@ Draft three to five questions for the unit, each with:
 - an explanation of one or two sentences, for the instructor to use in class.
 - a type: *video*, *task* or *skill*, with its source.
 
+Video notes come first: for the videos due before this session (the previous unit's homework, which the quiz and the session build on) and for the videos due before the next one (this unit's homework), a note per video written from its transcript should exist (for example `checks/videos/week-NN.md`: what it teaches, what it assumes, gaps for the tasks). If notes are missing or a transcript is not readable (sign-in, paywall), say so explicitly, name the videos, and ask the instructor for access or the transcripts. Continue without them only if the instructor agrees, and then state the risk in the result: questions, slides or tasks may rest on content the video does not cover, or miss what it does. Write missing notes in a sub-agent with a fresh context when your environment supports it (one per week of videos): it reads the transcripts and returns the notes file, so the transcripts do not fill this session.
+
 Base questions on what the material actually says. When a question rests on a video you cannot read, mark it *from the title only* in the explanation; the instructor checks it against the video.
 
 Show the questions and wait for the instructor. Then write them into the source.
@@ -45,6 +47,8 @@ Show the questions and wait for the instructor. Then write them into the source.
 Answers and explanations never appear in a participant-facing file or in a public location.
 
 ## 4. Hand over
+
+When the instructor sends the link, check it as a learner without an account sees it. Microsoft Forms defaults to “Only people in my organization”, which locks out learners outside it: run [`scripts/check_forms_link.py`](scripts/check_forms_link.py) `<link> --title "<house-style title>" --questions <quiz + closing>`, which reports whether anyone can respond and compares title and question count. If it says no, ask the instructor to set *Settings › Who can fill out this form › Anyone can respond*; another tool: open the link in a private browser window.
 
 Record the quiz link in `RESOURCES.md` for the unit (column *Quiz*). The slides show the link (and a QR code, where the slide format allows), not the questions; `/to-slides` takes it from `RESOURCES.md`.
 

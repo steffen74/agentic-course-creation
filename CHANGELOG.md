@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Fresh contexts: `/ask-course` recommends starting each skill in a new session (the course files hold the state; interactive skills stay in the session the instructor talks to). Reading-heavy parts run in sub-agents and return summaries: video notes in `/review-unit`, `/to-quiz` and `/to-slides`, recording transcripts in `/course-retro`. Feedback from a real course: a weeks-long session lost detail in summaries.
+
+- New terms are explained where learners first meet them: a new typical gap in `assumed-knowledge`, a question in `/walk-through`, a build rule in `/to-slides` and a check in `course-checks`. Feedback from a real course: “experiment card 1” appeared on a page and four slides, explained only in optional self-study.
+
+- `/review-unit`, `/to-quiz` and `/to-slides` check first that video notes from transcripts exist for the videos due before this session and before the next one; missing notes or unreadable transcripts are named, the instructor is asked for access, and work without them states the risk. `course-checks` lists it. Feedback from a real course.
+
+- `/to-quiz` checks the quiz link as a learner without an account sees it: new `scripts/check_forms_link.py` reports for Microsoft Forms whether anyone can respond (the default is only the organization), and compares title and question count with the source; `course-checks` lists it. Feedback from a real course.
+
+- `/course-retro` reconstructs block times from a recording transcript when no time log exists, and ranks proposals by how many learners they affect; issues of a single learner or team are logged as not followed up. `course-checks` and `/to-slides`: a question slide takes 4–5 minutes, each breakout round about 3 minutes extra. Feedback from a real course: four breakout rounds and question slides pushed the last group-work round out of a session.
+
 - `/to-slides`: the first slide of each block names its minutes in its kicker, and once the deck exists those minutes are the timing source (instructors edit them on the slides). New script `scripts/deck_timing.py` adds them up for a deck stored as files, fails when they exceed the session length and rewrites the hidden timing slide with `--write-timing`; `course-checks` lists it. Presenter cues such as click counts go into the speaker notes. Feedback from a real course: minutes drifted between deck, timing slide and session plan while the instructor edited the deck.
 
 ## 0.3.0 – 2026-11-23
