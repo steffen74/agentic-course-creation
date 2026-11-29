@@ -37,6 +37,7 @@ Course material fails quietly: a missing step, a renamed repository or a sample 
 | No sample answer appears on a slide before the task it answers | Session plan order | manual |
 | The slide PDF in the handbook is the current deck, without speaker notes or hidden answer slides | Deck version, `RESOURCES.md` | manual |
 | Quiz questions cover only content learners met before the session | Previous unit’s material | walkthrough or manual |
+| Video notes from transcripts exist for the videos due before this session and before the next one; missing ones are named and their risk stated | Video notes (e.g. `checks/videos/week-NN.md`) | manual |
 | Quiz answers and explanations appear only in the private source and the tool’s answer settings | `RESOURCES.md` visibility column | automated (search) |
 | The quiz link on the slides and in `RESOURCES.md` opens the quiz for this unit, without signing in (anyone can respond), with the house-style title and all questions | The tool | automated for Microsoft Forms (`to-quiz/scripts/check_forms_link.py`), otherwise a private browser window |
 

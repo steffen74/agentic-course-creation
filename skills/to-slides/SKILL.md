@@ -24,6 +24,8 @@ Write the answer as `- Slides: <format>, <deck location>, <outline location>, <p
 
 ## 2. Outline from the plan
 
+Video notes come first: for the videos due before this session (the previous unit's homework, which the quiz and the session build on) and for the videos due before the next one (this unit's homework), a note per video written from its transcript should exist (for example `checks/videos/week-NN.md`: what it teaches, what it assumes, gaps for the tasks). If notes are missing or a transcript is not readable (sign-in, paywall), say so explicitly, name the videos, and ask the instructor for access or the transcripts. Continue without them only if the instructor agrees, and then state the risk in the result: questions, slides or tasks may rest on content the video does not cover, or miss what it does.
+
 Write the outline to its file before any slide: a timing table (plan minutes, slides and minutes per slide for each block), then one entry per block of the session plan, in its order:
 
 - **Opening**: a cover and an agenda slide with the plan’s blocks and minutes, even though the plan does not list them.
