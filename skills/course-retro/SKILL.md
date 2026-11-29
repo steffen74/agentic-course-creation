@@ -10,7 +10,7 @@ Make the next unit, the next run and the skill set better from what happened. Re
 
 ## 1. Collect signals
 
-Ask the instructor what happened, in one round: what went differently than planned, where learners got stuck, which questions came up more than once, which deliverables were missing. Add facts you can look up yourself (chat questions the instructor pastes, quiz results, deliverables in repositories). Copy anything the instructor pastes into the chat verbatim into `SIGNALS.md` first (without participant names) and confirm. Write each as an entry in `SIGNALS.md`; no names of participants.
+Ask the instructor what happened, in one round: what went differently than planned, where learners got stuck, which questions came up more than once, which deliverables were missing. Add facts you can look up yourself (chat questions the instructor pastes, quiz results, deliverables in repositories). A recording transcript gives the clock time of each block: when nobody noted the start times, reconstruct them from it and compare with the plan. Copy anything the instructor pastes into the chat verbatim into `SIGNALS.md` first (without participant names) and confirm. Write each as an entry in `SIGNALS.md`; no names of participants.
 
 ## 2. Explain each signal
 
@@ -18,7 +18,7 @@ For every signal, find the cause before proposing anything. Load `assumed-knowle
 
 ## 3. Propose
 
-A numbered list, each with evidence and a recommendation, in these categories:
+A numbered list, each with evidence and a recommendation, ranked by how many learners it affects. An issue of one learner or one team (an account mix-up, a single question) goes into `SIGNALS.md` as not followed up, unless the instructor asks for more: the handbook and the learners' own assistant cover it, and class time is better spent elsewhere. Categories:
 
 - **Fix now**: what learners of this run need, before the next session (an announcement, a corrected page). Draft the exact text, and fix every mirror listed in `RESOURCES.md`, including earlier slide decks.
 - **Check**: the check that would have caught it, with its type (automated, walkthrough, manual). A mistake caught by a learner is a check waiting to be written.

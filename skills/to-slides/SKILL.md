@@ -47,7 +47,7 @@ Build the deck in the settled format and template:
 - Only what the room needs at that moment of the session. Links to other units, outlooks, background and where to find things later go into the speaker notes; the homework and outlook slides are the exception, since that is their job.
 - Every link, repository name, command and deadline exactly as in its source of truth in `RESOURCES.md`.
 - Live demos get a fallback slide (a screenshot or the expected output) in case the demo fails.
-- Minutes on the slides: the first slide of each block names its minutes in its kicker (`Group work · 20 minutes`); the slides after it belong to that block. Instructors edit minutes on the slides, so once the deck exists these are the timing source; a presenter cue like a click count goes into the speaker notes, never onto the slide.
+- Minutes on the slides: the first slide of each block names its minutes in its kicker (`Group work · 20 minutes`); the slides after it belong to that block. Instructors edit minutes on the slides, so once the deck exists these are the timing source. Price a slide that asks the room questions at 4–5 minutes, and add about 3 minutes per breakout round; a presenter cue like a click count goes into the speaker notes, never onto the slide.
 
 ## 4. Check and hand over
 
