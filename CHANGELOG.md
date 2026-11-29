@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New terms are explained where learners first meet them: a new typical gap in `assumed-knowledge`, a question in `/walk-through`, a build rule in `/to-slides` and a check in `course-checks`. Feedback from a real course: “experiment card 1” appeared on a page and four slides, explained only in optional self-study.
+
 - `/review-unit`, `/to-quiz` and `/to-slides` check first that video notes from transcripts exist for the videos due before this session and before the next one; missing notes or unreadable transcripts are named, the instructor is asked for access, and work without them states the risk. `course-checks` lists it. Feedback from a real course.
 
 - `/to-quiz` checks the quiz link as a learner without an account sees it: new `scripts/check_forms_link.py` reports for Microsoft Forms whether anyone can respond (the default is only the organization), and compares title and question count with the source; `course-checks` lists it. Feedback from a real course.

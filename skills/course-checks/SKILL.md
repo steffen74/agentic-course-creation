@@ -30,6 +30,7 @@ Course material fails quietly: a missing step, a renamed repository or a sample 
 | Setup works from scratch on each supported system | A clean machine or container per system | walkthrough or manual |
 | Sample answers match the current data | Running the code | automated |
 | Tasks name where to work (repository, folder, file) | — | walkthrough |
+| Every new term (from a tool, a skill or the course) is explained in one sentence on the required page or slide where learners first meet it, not only in optional material | List of the unit's new terms vs. its pages and slides | walkthrough or manual |
 | Paid features are marked, with the free alternative | Block 5 tool costs | manual |
 | Slides match the session plan and participant page (task wording, links, commands, deadlines) | Session plan, `RESOURCES.md` | automated (search) or manual |
 | Slide timing fits the plan (slides per input block vs. its minutes; a slide that asks the room questions before each click takes 4–5 minutes; each breakout or group-room round adds about 3 minutes to open, join and close, more in a hybrid room) | Session plan | manual |

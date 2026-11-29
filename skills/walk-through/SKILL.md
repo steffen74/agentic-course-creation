@@ -29,7 +29,7 @@ Write down, before walking, what the persona knows and has:
 Go through the participant-facing pages in the order a learner reads them. For every instruction, ask:
 
 1. **Can they find it?** Is every file, repository, link, room or tool the step needs named, with a link or an exact location?
-2. **Can they do it?** Does the step need a concept, command, account, permission, installed tool or paid plan that is not in the knowledge state?
+2. **Can they do it?** Does the step need a concept, command, account, permission, installed tool or paid plan that is not in the knowledge state? Does it use a term (from a tool, a skill or the course) that no required page has explained yet? Optional material does not count.
 3. **Do they know when it worked?** Is there an expected result, and what to do when it fails?
 4. **Does it fit together?** Does this step contradict another page (different repo name, different command, different deadline)?
 
