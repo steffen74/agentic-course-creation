@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Video gaps reach the reviews: new video notes are logged in `SIGNALS.md` (`/walk-through`), and `/review-unit` reads every open signal for the unit and the video notes, turning each listed gap into a finding or naming where it was fixed.
+
 ## 0.4.0 (2026-11-30)
 
 - Timing from course retros: a quiz with discussion takes about 4 minutes per item, a live demo twice its rehearsed time (at least 5 minutes if never rehearsed), setup steps in group tasks get their own minutes, the block to cut is never the activity its block exists for and comes after the homework; actual start times are noted for the retro (`/to-slides`, `/draft-unit`, `course-checks`).
