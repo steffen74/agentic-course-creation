@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `/to-quiz` checks the quiz link as a learner without an account sees it: new `scripts/check_forms_link.py` reports for Microsoft Forms whether anyone can respond (the default is only the organization), and compares title and question count with the source; `course-checks` lists it. Feedback from a real course.
+
 - `/course-retro` reconstructs block times from a recording transcript when no time log exists, and ranks proposals by how many learners they affect; issues of a single learner or team are logged as not followed up. `course-checks` and `/to-slides`: a question slide takes 4–5 minutes, each breakout round about 3 minutes extra. Feedback from a real course: four breakout rounds and question slides pushed the last group-work round out of a session.
 
 - `/to-slides`: the first slide of each block names its minutes in its kicker, and once the deck exists those minutes are the timing source (instructors edit them on the slides). New script `scripts/deck_timing.py` adds them up for a deck stored as files, fails when they exceed the session length and rewrites the hidden timing slide with `--write-timing`; `course-checks` lists it. Presenter cues such as click counts go into the speaker notes. Feedback from a real course: minutes drifted between deck, timing slide and session plan while the instructor edited the deck.

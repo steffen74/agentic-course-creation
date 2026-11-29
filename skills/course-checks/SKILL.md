@@ -38,7 +38,7 @@ Course material fails quietly: a missing step, a renamed repository or a sample 
 | The slide PDF in the handbook is the current deck, without speaker notes or hidden answer slides | Deck version, `RESOURCES.md` | manual |
 | Quiz questions cover only content learners met before the session | Previous unit’s material | walkthrough or manual |
 | Quiz answers and explanations appear only in the private source and the tool’s answer settings | `RESOURCES.md` visibility column | automated (search) |
-| The quiz link on the slides and in `RESOURCES.md` opens the quiz for this unit | The tool | manual |
+| The quiz link on the slides and in `RESOURCES.md` opens the quiz for this unit, without signing in (anyone can respond), with the house-style title and all questions | The tool | automated for Microsoft Forms (`to-quiz/scripts/check_forms_link.py`), otherwise a private browser window |
 
 ## Where checks live
 

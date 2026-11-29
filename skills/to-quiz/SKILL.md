@@ -46,6 +46,8 @@ Answers and explanations never appear in a participant-facing file or in a publi
 
 ## 4. Hand over
 
+When the instructor sends the link, check it as a learner without an account sees it. Microsoft Forms defaults to “Only people in my organization”, which locks out learners outside it: run [`scripts/check_forms_link.py`](scripts/check_forms_link.py) `<link> --title "<house-style title>" --questions <quiz + closing>`, which reports whether anyone can respond and compares title and question count. If it says no, ask the instructor to set *Settings › Who can fill out this form › Anyone can respond*; another tool: open the link in a private browser window.
+
 Record the quiz link in `RESOURCES.md` for the unit (column *Quiz*). The slides show the link (and a QR code, where the slide format allows), not the questions; `/to-slides` takes it from `RESOURCES.md`.
 
 If the instructor pastes questions or answers into the chat, copy them verbatim into the quiz source first and confirm. Offer a commit (when the course repository uses git).
