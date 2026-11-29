@@ -34,6 +34,7 @@ Not only concepts. Gaps come at least as often from:
 - A task needs a concept that is scheduled for a later unit.
 - A video only reviews a concept and refers to a course the learners never took (“if this is new to you, revisit the previous course”).
 - The videos show a tool in a different interface (terminal, IDE panel, app, cloud) than the one used in class, and nothing says it is the same tool.
+- A term from a tool or skill (an “experiment card”, a “checkpoint”, a “driver”) is used on a page or slide before anything explains it; the explanation exists only in optional material, or only appears when the tool runs. Every new term gets one plain sentence where learners first meet it.
 
 ## Red flags in class
 

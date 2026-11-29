@@ -10,6 +10,8 @@ Build the slides for one unit. Read `COURSE-CANVAS.md`, `RESOURCES.md`, `DECISIO
 
 ## 1. Settle the format once
 
+If `AGENTS.md` says `Slides: none` (for example a self-study course), stop: say so and suggest `/walk-through`.
+
 The format is normally settled in `/setup-course`. If `AGENTS.md` has no `Slides:` line, ask, leading with a recommendation from what exists (earlier decks, the tools in block 5):
 
 - **Format and tool**: for example a claude.ai Slides artifact, `.pptx`, Google Slides, Markdown slides (Marp, reveal.js).
@@ -21,6 +23,8 @@ The format is normally settled in `/setup-course`. If `AGENTS.md` has no `Slides
 Write the answer as `- Slides: <format>, <deck location>, <outline location>, <published to participants: yes|no>, template <link>` in `AGENTS.md` and log it in `DECISIONS.md`.
 
 ## 2. Outline from the plan
+
+Video notes come first: for the videos due before this session (the previous unit's homework, which the quiz and the session build on) and for the videos due before the next one (this unit's homework), a note per video written from its transcript should exist (for example `checks/videos/week-NN.md`: what it teaches, what it assumes, gaps for the tasks). If notes are missing or a transcript is not readable (sign-in, paywall), say so explicitly, name the videos, and ask the instructor for access or the transcripts. Continue without them only if the instructor agrees, and then state the risk in the result: questions, slides or tasks may rest on content the video does not cover, or miss what it does. Write missing notes in a sub-agent with a fresh context when your environment supports it (one per week of videos): it reads the transcripts and returns the notes file, so the transcripts do not fill this session.
 
 Write the outline to its file before any slide: a timing table (plan minutes, slides and minutes per slide for each block), then one entry per block of the session plan, in its order:
 
@@ -49,13 +53,17 @@ Build the deck in the settled format and template:
 - Every link, repository name, command and deadline exactly as in its source of truth in `RESOURCES.md`.
 - Slides and notes refer to a video or reading by when learners meet it: material assigned after the session is “homework after this session”, never “the video covers …”.
 - Live demos get a fallback slide (a screenshot or the expected output) in case the demo fails.
+- A term learners meet for the first time (from a tool, a skill or the course) is explained in one plain sentence on the slide where it first appears, never only in the speaker notes or on a later slide.
+- Minutes on the slides: the first slide of each block names its minutes in its kicker (`Group work · 20 minutes`); the slides after it belong to that block. Instructors edit minutes on the slides, so once the deck exists these are the timing source. Price a slide that asks the room questions at 4–5 minutes, and add about 3 minutes per breakout round; a presenter cue like a click count goes into the speaker notes, never onto the slide.
 
 ## 4. Check and hand over
 
-Run the slide checks from `course-checks` (consistency with plan and participant page, timing, no early sample answers, links). Fix what fails, then show the deck with a list of the slides you were unsure about.
+Run the slide checks from `course-checks` (consistency with plan and participant page, timing, no early sample answers, links). For a deck stored as files, run [`scripts/deck_timing.py`](scripts/deck_timing.py) on a fresh copy after every change to the deck, also after the instructor edited it: it adds up the minutes on the slides, fails when they exceed the session length and, with `--write-timing`, rewrites the hidden timing slide from them. Then bring the session plan and the outline in line with the slides. Fix what fails, then show the deck with a list of the slides you were unsure about.
 
 Decks are mirrors: they repeat facts from the session plan and the participant page, including their gaps. Add each deck to the mirrors of those facts in `RESOURCES.md`, so a fix to a page also reaches the decks that repeat it.
 
 If decks are published to participants, publish the approved deck to the handbook: export it as PDF (when the slide tool can only be exported by hand, ask the instructor to export it and say exactly where to save it), name it after the unit (for example `week-02-slides.pdf`), put it in the handbook’s assets path from `AGENTS.md`, remove speaker notes and hidden answer slides from the export, and link it from the unit’s participant page under its materials. A later change to the deck means a new export; the PDF in the handbook is a mirror of the deck.
+
+Offer a commit (when the course repository uses git).
 
 Done when the instructor has approved the deck, `RESOURCES.md` lists it for the unit with status *draft*, and its location is linked from the session plan, and, if published, the PDF is linked from the unit’s participant page. If the deck is published to participants, suggest `/walk-through <unit>` next; otherwise `/review-unit <unit>`.

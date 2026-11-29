@@ -30,7 +30,7 @@ Write down, before walking, what the persona knows and has:
 Go through the participant-facing pages in the order a learner reads them. For every instruction, ask:
 
 1. **Can they find it?** Is every file, repository, link, room or tool the step needs named, with a link or an exact location?
-2. **Can they do it?** Does the step need a concept, command, account, permission, installed tool or paid plan that is not in the knowledge state?
+2. **Can they do it?** Does the step need a concept, command, account, permission, installed tool or paid plan that is not in the knowledge state? Does it use a term (from a tool, a skill or the course) that no required page has explained yet? Optional material does not count.
 3. **Do they know when it worked?** Is there an expected result, and what to do when it fails?
 4. **Does it fit together?** Does this step contradict another page (different repo name, different command, different deadline)?
 5. **Do the videos cover it?** Does a video the step relies on teach what the step needs, in the order the page lists them, without assuming material outside the course, and with the tool in the interface the learner uses?
@@ -60,4 +60,4 @@ Then:
 
 End with the knowledge the walk had to assume that is not on the boundary: each item is either a gap in the material or a missing entry in block 6. Which one is the instructor’s decision.
 
-Append a dated entry to `SIGNALS.md` (source: *walkthrough*, persona, unit, counts per severity, link to the report). Done when every participant-facing step of the unit has a row or is listed under *walked without finding*, and the report says which steps were executed. Suggest `/review-unit` for fixes, or `/course-retro` when the gap points to a missing check.
+When you hand the report to the instructor, lead with the cross-persona list and at most five blockers; the rest stays in the report file. Append a dated entry to `SIGNALS.md` (source: *walkthrough*, persona, unit, counts per severity, link to the report). Offer a commit (when the course repository uses git). Done when every participant-facing step of the unit has a row or is listed under *walked without finding*, and the report says which steps were executed. Suggest `/review-unit` for fixes, or `/course-retro` when the gap points to a missing check.

@@ -1,0 +1,63 @@
+{
+  "core_version": "0.2.3",
+  "source": "https://github.com/steffen74/agentic-skillset-builder",
+  "setup": "setup-course",
+  "files": [
+    {
+      "core": "files/release-skillset.SKILL.md",
+      "path": ".claude/skills/release-skillset/SKILL.md",
+      "mode": "verbatim",
+      "core_sha": "1f1b0835a0f7",
+      "sha": "1f1b0835a0f7"
+    },
+    {
+      "core": "files/pages.yml",
+      "path": ".github/workflows/pages.yml",
+      "mode": "verbatim",
+      "core_sha": "68a504c2ae3b",
+      "sha": "68a504c2ae3b"
+    },
+    {
+      "core": "files/build_site.py",
+      "path": "scripts/build_site.py",
+      "mode": "verbatim",
+      "core_sha": "c117081d94f8",
+      "sha": "c117081d94f8"
+    },
+    {
+      "core": "files/check_skillset.py",
+      "path": "scripts/check_skillset.py",
+      "mode": "verbatim",
+      "core_sha": "2f791f6862d7",
+      "sha": "2f791f6862d7"
+    },
+    {
+      "core": "files/DECISIONS.md",
+      "path": "skills/setup-course/templates/DECISIONS.md",
+      "mode": "adapted",
+      "core_sha": "4459c191075f",
+      "sha": "1623193d730b"
+    },
+    {
+      "core": "files/SIGNALS.md",
+      "path": "skills/setup-course/templates/SIGNALS.md",
+      "mode": "adapted",
+      "core_sha": "e8c31e393d39",
+      "sha": "34837cb6552f"
+    },
+    {
+      "core": "files/show-canvas.SKILL.md",
+      "path": "skills/show-canvas/SKILL.md",
+      "mode": "adapted",
+      "core_sha": "180932d3445b",
+      "sha": "ea180f17bd5c"
+    },
+    {
+      "core": "files/render_canvas.py",
+      "path": "skills/show-canvas/scripts/render_canvas.py",
+      "mode": "verbatim",
+      "core_sha": "e3b4b3e2fd8a",
+      "sha": "e3b4b3e2fd8a"
+    }
+  ]
+}

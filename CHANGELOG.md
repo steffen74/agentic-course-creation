@@ -2,6 +2,27 @@
 
 ## Unreleased
 
+- Fresh contexts: `/ask-course` recommends starting each skill in a new session (the course files hold the state; interactive skills stay in the session the instructor talks to). Reading-heavy parts run in sub-agents and return summaries: video notes in `/review-unit`, `/to-quiz` and `/to-slides`, recording transcripts in `/course-retro`. Feedback from a real course: a weeks-long session lost detail in summaries.
+
+- New terms are explained where learners first meet them: a new typical gap in `assumed-knowledge`, a question in `/walk-through`, a build rule in `/to-slides` and a check in `course-checks`. Feedback from a real course: “experiment card 1” appeared on a page and four slides, explained only in optional self-study.
+
+- `/review-unit`, `/to-quiz` and `/to-slides` check first that video notes from transcripts exist for the videos due before this session and before the next one; missing notes or unreadable transcripts are named, the instructor is asked for access, and work without them states the risk. `course-checks` lists it. Feedback from a real course.
+
+- `/to-quiz` checks the quiz link as a learner without an account sees it: new `scripts/check_forms_link.py` reports for Microsoft Forms whether anyone can respond (the default is only the organization), and compares title and question count with the source; `course-checks` lists it. Feedback from a real course.
+
+- `/course-retro` reconstructs block times from a recording transcript when no time log exists, and ranks proposals by how many learners they affect; issues of a single learner or team are logged as not followed up. `course-checks` and `/to-slides`: a question slide takes 4–5 minutes, each breakout round about 3 minutes extra. Feedback from a real course: four breakout rounds and question slides pushed the last group-work round out of a session.
+
+- `/to-slides`: the first slide of each block names its minutes in its kicker, and once the deck exists those minutes are the timing source (instructors edit them on the slides). New script `scripts/deck_timing.py` adds them up for a deck stored as files, fails when they exceed the session length and rewrites the hidden timing slide with `--write-timing`; `course-checks` lists it. Presenter cues such as click counts go into the speaker notes. Feedback from a real course: minutes drifted between deck, timing slide and session plan while the instructor edited the deck.
+
+## 0.3.0 – 2026-11-23
+
+- `/setup-course` asks for the course folder (a course can live in `course/` of another repository), the format (sessions or self-study), the visibility rule that fits it, and the course language (templates are translated, structure kept). The `AGENTS.md` section gets `Format:` and `Language:` lines and paths with the folder.
+- Self-study courses: `/draft-unit` writes pages with exercise, reference solution and self-check instead of a session plan; `/to-quiz` and `/to-slides` stop when the course has none. In a public self-study course, solutions are part of the course and the visibility checks look for learner data instead.
+- `/draft-unit` takes scripted replies and expected answers from a real run of the tool learners use; new walk-through check that they match the current tool.
+- Patterns from the Agentic Skillset Builder: `/grill-course` and `/draft-unit` ask for the instructor's words first and keep rounds short; `/to-quiz` and `/course-retro` copy input pasted in chat into the files; `/map-resources`, `/to-course-plan`, `/walk-through` and `/review-unit` present decisions in batches of at most five; every writing skill offers a commit; `/setup-course` creates `CLAUDE.md`; `/course-retro` writes skill proposals to `SKILL-PROPOSALS.md`.
+- Adopted the core of the Agentic Skillset Builder (`.skillset-core.json`): `render_canvas.py` with `--print`/`--pdf` (HTML output unchanged), `scripts/check_skillset.py`, maintainer skill `release-skillset`. The printed canvas is now generated from `COURSE-CANVAS.md` (its prompts moved into `print:` lines), so the template is the single source of the canvas.
+- `/show-canvas` also counts decisions logged with `**Canvas block:**` (the decision log format of Agentic Data Science).
+
 ## 0.2.0 – 2026-11-05
 
 - New skill `/show-canvas`: renders `COURSE-CANVAS.md` as an HTML page laid out like the printed canvas (`scripts/render_canvas.py`, standard library only). Empty blocks are marked as not decided or not drafted; with `DECISIONS.md`, each block shows its decisions and those newer than the canvas version. `live` re-renders on every change. Also reads the `CANVAS.md` of Agentic Data Science.

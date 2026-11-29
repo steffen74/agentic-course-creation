@@ -1,6 +1,6 @@
 ---
 name: draft-unit
-description: Draft the resources for one unit (instructor session plan, participant page, template or code changes) from the course plan, writing the learner's expected path before the content. Type the unit after the command.
+description: Draft the resources for one unit (instructor session plan or, for self-study, the page with exercise and self-check; participant page; template or code changes) from the course plan, writing the learner's expected path before the content. Type the unit after the command.
 disable-model-invocation: true
 ---
 
@@ -10,7 +10,7 @@ Draft one unit’s resources. Read `COURSE-CANVAS.md`, `PLAN.md`, `PERSONAS.md`,
 
 ## 1. Write the path first
 
-Before any content, write the **learner path** for the unit as a numbered list in the session file’s instructor notes: every step a learner takes from opening the participant page to handing in the deliverable, each with
+Before any content, ask the instructor in a few words what this unit should achieve and what learners should do in it; then write the **learner path** for the unit as a numbered list in the session file’s instructor notes: every step a learner takes from opening the participant page to handing in the deliverable, each with
 
 - what they need (concept, tool, file, link, account) and where that came from (boundary, earlier unit, this page),
 - the expected result they can see.
@@ -25,6 +25,10 @@ Draft what the unit needs according to `RESOURCES.md`, each in its own location:
 - **Participant**: goals, tasks, deliverable, material with lengths. Load `learner-instructions`.
 - **Template or code**: notebooks, data, configuration the tasks rely on.
 
+In a **self-study** course (see `Format:` in `AGENTS.md`) there is no session plan: the participant page carries the input, the exercise with its start state, a reference solution to compare with and self-check questions with a collapsible answer; the learner path goes into the planning folder (for example `PLAN.md`) instead of session notes.
+
+When a task has learners use a tool that answers them (an agent, a skill, a program), take the expected answers and scripted replies from a real run of that tool, not from memory, and note which run. After the tool changes, re-run before the page is released; drift between page and tool is the most common walk-through finding.
+
 Choose videos and readings from their transcripts or text, not their titles: write or reuse the video notes and ask for access to unreadable ones as in `walk-through`. A video that teaches something else, in another language, or with a setup the course does not use is a choice for the instructor.
 
 Compute sample answers by running the code on the course data, never from memory. Quote numbers with how they were computed.
@@ -33,4 +37,4 @@ Compute sample answers by running the code on the course data, never from memory
 
 Show the drafts with a short list of choices you made (task wording, which video, how much is optional) and what you were unsure about. The instructor edits or approves. Log choices that affect other units in `DECISIONS.md`.
 
-Done when the instructor has approved the drafts and `RESOURCES.md` lists the unit as *draft*. Suggest `/to-slides <unit>` if the session has input blocks, then `/walk-through <unit>`; never mark a unit *released* in this skill.
+Done when the instructor has approved the drafts and `RESOURCES.md` lists the unit as *draft*. Offer a commit (when the course repository uses git). Suggest `/to-slides <unit>` if the session has input blocks, then `/walk-through <unit>`; never mark a unit *released* in this skill.
