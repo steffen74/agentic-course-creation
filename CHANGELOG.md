@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Quiz answer marks: `check_forms_link.py` reads every option and fails when one carries an answer mark (a tick, “(correct)”); `--list` prints questions and options for a comparison with the source. `/to-quiz` and `course-checks` rerun it after every edit by hand and on the morning of the session. Feedback from a real course: a tick added while replacing a question by hand showed every respondent the answer.
+- Input timing: an input on new concepts that invites questions takes about 1.5 times its slide time, or gets a question slot of its own (`course-checks`). Feedback from a real course: two inputs overran by half for questions worth answering.
+
 - Video gaps reach the reviews: new video notes are logged in `SIGNALS.md` (`/walk-through`), and `/review-unit` reads every open signal for the unit and the video notes, turning each listed gap into a finding or naming where it was fixed.
 
 ## 0.4.0 (2026-11-30)
