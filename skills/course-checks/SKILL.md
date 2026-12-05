@@ -33,7 +33,7 @@ Course material fails quietly: a missing step, a renamed repository or a sample 
 | Every new term (from a tool, a skill or the course) is explained in one sentence on the required page or slide where learners first meet it, not only in optional material | List of the unit's new terms vs. its pages and slides | walkthrough or manual |
 | Paid features are marked, with the free alternative | Block 5 tool costs | manual |
 | Slides match the session plan and participant page (task wording, links, commands, deadlines) | Session plan, `RESOURCES.md` | automated (search) or manual |
-| Slide timing fits the plan (slides per input block vs. its minutes; a slide that asks the room questions before each click takes 4–5 minutes; each breakout or group-room round adds about 3 minutes to open, join and close, more in a hybrid room) | Session plan | manual |
+| Slide timing fits the plan (slides per input block vs. its minutes; a slide that asks the room questions before each click takes 4–5 minutes; an input on new concepts that invites questions takes about 1.5 times its slide time, or gets a question slot of its own; each breakout or group-room round adds about 3 minutes to open, join and close, more in a hybrid room) | Session plan | manual |
 | The block minutes on the slides add up to at most the session length, and the hidden timing slide matches them | The slides’ minutes | automated (`to-slides/scripts/deck_timing.py`) |
 | Session plan blocks add up to the session length; quiz with discussion about 4 min per item, live demo twice its rehearsed time (at least 5 min if not rehearsed); setup steps in group tasks have their own minutes; one block marked to cut, never the activity its block exists for, homework before it; rechecked after every change to the plan | Session plan | automated (sum), manual (rest) |
 | Actual start time of each block noted during the session, for the retro | Session | manual |
@@ -44,7 +44,7 @@ Course material fails quietly: a missing step, a renamed repository or a sample 
 | The listed videos teach what the tasks and the quiz rely on, without assuming material outside the course | Video notes from the transcripts | walkthrough |
 | Video notes from transcripts exist for the videos due before this session and before the next one; missing ones are named and their risk stated | Video notes (e.g. `checks/videos/week-NN.md`) | manual |
 | Quiz answers and explanations appear only in the private source and the tool’s answer settings | `RESOURCES.md` visibility column | automated (search) |
-| The quiz link on the slides and in `RESOURCES.md` opens the quiz for this unit, without signing in (anyone can respond), with the house-style title and all questions | The tool | automated for Microsoft Forms (`to-quiz/scripts/check_forms_link.py`), otherwise a private browser window |
+| The quiz link on the slides and in `RESOURCES.md` opens the quiz for this unit, without signing in (anyone can respond), with the house-style title and all questions, the same options as the source and no answer mark in any option; rerun after every edit by hand | The tool | automated for Microsoft Forms (`to-quiz/scripts/check_forms_link.py --list`), otherwise a private browser window |
 
 ## Where checks live
 

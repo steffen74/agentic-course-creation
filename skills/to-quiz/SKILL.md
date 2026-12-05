@@ -48,7 +48,7 @@ Answers and explanations never appear in a participant-facing file or in a publi
 
 ## 4. Hand over
 
-When the instructor sends the link, check it as a learner without an account sees it. Microsoft Forms defaults to “Only people in my organization”, which locks out learners outside it: run [`scripts/check_forms_link.py`](scripts/check_forms_link.py) `<link> --title "<house-style title>" --questions <quiz + closing>`, which reports whether anyone can respond and compares title and question count. If it says no, ask the instructor to set *Settings › Who can fill out this form › Anyone can respond*; another tool: open the link in a private browser window.
+When the instructor sends the link, check it as a learner without an account sees it. Microsoft Forms defaults to “Only people in my organization”, which locks out learners outside it: run [`scripts/check_forms_link.py`](scripts/check_forms_link.py) `<link> --title "<house-style title>" --questions <quiz + closing> --list`, which reports whether anyone can respond, compares title and question count, fails on an answer mark in any option and lists the questions for a comparison with the source. Run it again after every edit by hand in the tool and on the morning of the session. If it says no, ask the instructor to set *Settings › Who can fill out this form › Anyone can respond*; another tool: open the link in a private browser window.
 
 Record the quiz link in `RESOURCES.md` for the unit (column *Quiz*). The slides show the link (and a QR code, where the slide format allows), not the questions; `/to-slides` takes it from `RESOURCES.md`.
 
