@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Slides that show instead of list (`/to-slides`): short one-line titles that state the point, one visual per content slide (a process, a chart, a grid, a timeline, icons), about 30 words besides the title with the rest in the speaker notes, click steps for processes, and a preview of every built slide before the checks. Feedback from a real course: decks were text-heavy, and slides redrawn this way read far better.
 - Quiz answer marks: `check_forms_link.py` reads every option and fails when one carries an answer mark (a tick, “(correct)”); `--list` prints questions and options for a comparison with the source. `/to-quiz` and `course-checks` rerun it after every edit by hand and on the morning of the session. Feedback from a real course: a tick added while replacing a question by hand showed every respondent the answer.
 - Input timing: an input on new concepts that invites questions takes about 1.5 times its slide time, or gets a question slot of its own (`course-checks`). Feedback from a real course: two inputs overran by half for questions worth answering.
 
