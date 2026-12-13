@@ -116,6 +116,22 @@ def answer_key(questions, name):
     return "\n".join(lines)
 
 
+def letter_spread(questions):
+    # Warn when the correct answers cluster on one letter (learners spot the pattern).
+    graded = [q for q in questions if q["correct"]]
+    if len(graded) < 3:
+        return None
+    letters = [q["correct"] for q in graded]
+    width = max(len(q["options"]) for q in graded)
+    counts = {c: letters.count(c) for c in "ABCD"[:width]}
+    unused = [c for c, n in counts.items() if n == 0]
+    top = max(counts, key=counts.get)
+    spread = ", ".join(f"{c} {n}" for c, n in counts.items())
+    if counts[top] > len(graded) / 2 or (unused and len(graded) >= width):
+        return f"Warning: correct answers cluster ({spread}). Shuffle the options of some questions in the source."
+    return f"Correct answers: {spread}."
+
+
 def count(questions):
     return f"{len(questions)} question" + ("" if len(questions) == 1 else "s")
 
@@ -133,6 +149,9 @@ def main():
     a = p.parse_args()
 
     questions = load(a.csv, a.session)
+    spread = letter_spread(questions)
+    if spread:
+        print(spread)
     if a.closing:
         questions += load_closing(a.closing)
     name = a.name or f"Video check, session {a.session}"

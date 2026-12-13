@@ -41,6 +41,7 @@ Course material fails quietly: a missing step, a renamed repository or a sample 
 | Every in-session task uses only what learners met before it (earlier units, or an input or demo earlier in the session); no slide or note presents later homework as already seen | Session plan, video notes, `RESOURCES.md` | manual (outline) or walkthrough |
 | The slide PDF in the handbook is the current deck, without speaker notes or hidden answer slides | Deck version, `RESOURCES.md` | manual |
 | Quiz questions cover only content learners met before the session | Previous unit’s material | walkthrough or manual |
+| Correct answers spread across the letters: no letter for more than half the questions, every letter used when there are as many questions as options; no question gives its answer away in its wording | Quiz source | automated (`export_quiz.py` warns on clustering) and walkthrough |
 | The listed videos teach what the tasks and the quiz rely on, without assuming material outside the course | Video notes from the transcripts | walkthrough |
 | Video notes from transcripts exist for the videos due before this session and before the next one; missing ones are named and their risk stated | Video notes (e.g. `checks/videos/week-NN.md`) | manual |
 | Quiz answers and explanations appear only in the private source and the tool’s answer settings | `RESOURCES.md` visibility column | automated (search) |
