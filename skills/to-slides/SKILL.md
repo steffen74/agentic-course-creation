@@ -47,8 +47,10 @@ End the outline with the decisions it needs (overloaded blocks, missing content,
 Build the deck in the settled format and template:
 
 - Name blocks by what learners do (“Quiz”, “Show your results”), not by teaching terms (“video check”, “gallery walk”).
-- A title on every slide that states its point (“Most forecast errors fall on public holidays”), not a topic (“Results”).
-- Little text; what the instructor says belongs in the speaker notes, taken from the session plan.
+- A short title on every slide that states its point: one line, about six words or fewer (“Beat the usual”, “Two verdicts per card”), not a topic (“Results”) and not a summary of everything on the slide.
+- Show, don't list: every content slide carries one visual that holds the idea, such as a process as boxes and arrows, a small chart, a comparison grid, a timeline, or icons with short labels, drawn with the deck's own shapes and styles. Numbers in a visual that are not results are labelled as an illustration.
+- Little text: headings and short phrases, about 30 words besides the title. Full sentences, examples, caveats and what the instructor says go into the speaker notes, taken from the session plan.
+- A process or a diagram with several parts builds up with click steps, one part per click, with the click order in the speaker notes.
 - Only what the room needs at that moment of the session. Links to other units, outlooks, background and where to find things later go into the speaker notes; the homework and outlook slides are the exception, since that is their job.
 - Every link, repository name, command and deadline exactly as in its source of truth in `RESOURCES.md`.
 - Slides and notes refer to a video or reading by when learners meet it: material assigned after the session is “homework after this session”, never “the video covers …”.
@@ -58,7 +60,7 @@ Build the deck in the settled format and template:
 
 ## 4. Check and hand over
 
-Run the slide checks from `course-checks` (consistency with plan and participant page, timing, no early sample answers, links). For a deck stored as files, run [`scripts/deck_timing.py`](scripts/deck_timing.py) on a fresh copy after every change to the deck, also after the instructor edited it: it adds up the minutes on the slides, fails when they exceed the session length and, with `--write-timing`, rewrites the hidden timing slide from them. Then bring the session plan and the outline in line with the slides. Fix what fails, then show the deck with a list of the slides you were unsure about.
+Preview every slide you built or changed with all click steps shown: nothing outside the margins, nothing overlapping, no title on two lines. Then run the slide checks from `course-checks` (consistency with plan and participant page, timing, no early sample answers, links). For a deck stored as files, run [`scripts/deck_timing.py`](scripts/deck_timing.py) on a fresh copy after every change to the deck, also after the instructor edited it: it adds up the minutes on the slides, fails when they exceed the session length and, with `--write-timing`, rewrites the hidden timing slide from them. Then bring the session plan and the outline in line with the slides. Fix what fails, then show the deck with a list of the slides you were unsure about.
 
 Decks are mirrors: they repeat facts from the session plan and the participant page, including their gaps. Add each deck to the mirrors of those facts in `RESOURCES.md`, so a fix to a page also reaches the decks that repeat it.
 
