@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.5.0 (2026-12-13)
+
 - Quiz answers at random positions (`/to-quiz`): options are shuffled while drafting and the correct letters spread across the quiz; `export_quiz.py` prints the letter counts and warns when they cluster; a reorder in the tool goes back into the source. `/walk-through` takes the unit's quizzes as each persona, from what the persona knows at that point, without the answer key, then compares: unanswerable questions, terms not yet explained, wording that gives the answer away, clustered letters. `course-checks` lists both. Feedback from a real course: three of five correct answers were A, and one question repeated its answer in the wording.
 
 - Slides that show instead of list (`/to-slides`): short one-line titles that state the point, one visual per content slide (a process, a chart, a grid, a timeline, icons), about 30 words besides the title with the rest in the speaker notes, click steps for processes, and a preview of every built slide before the checks. Feedback from a real course: decks were text-heavy, and slides redrawn this way read far better.

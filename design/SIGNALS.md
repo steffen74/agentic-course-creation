@@ -11,6 +11,13 @@ Everything that shows how the work is going: dry runs and checks before somethin
 - **Status:** open | fixed in <commit/file> | turned into check <name>
 -->
 
+## 2026-12-13 · to-quiz, walk-through, review-unit, to-slides · real course (week 7 of the opencampus.sh course)
+
+- **What happened:** In one unit the quiz had the correct answer at A three times out of five and one question repeated its answer in the wording; the instructor reordered options by hand. The walkthrough (two personas, run as sub-agents) took the quiz for the first time and found the same clustering and two questions answerable by elimination; it also executed the network the page describes and found the skill-level mismatch (a debug check expecting a standardised target). The review settled four decisions as multiple-choice questions, the deck was built with one visual per slide and previewed locally.
+- **Who:** instructor (maintainer), walkthrough personas
+- **Severity:** friction
+- **Status:** fixed in v0.5.0 (`to-quiz` letter spread and `export_quiz.py` warning, `walk-through` quiz step, `course-checks` row)
+
 ## 2026-11-23 · draft-unit, walk-through · walk-throughs of the self-study course (Agentic Business Model Canvas)
 
 - **What happened:** Walk-throughs of all six units found scripted learner replies that no longer matched the skills the learners run (a rejected recommendation the skill no longer makes, dates in the past, a rule worded differently), and workload overruns of 20–35 minutes in three units. Fixed by a second reference run and taking every scripted reply from it.

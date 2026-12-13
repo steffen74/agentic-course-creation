@@ -12,6 +12,14 @@ One entry per decision, newest first. People decide; the agent proposes and reco
 - **Canvas:** block(s) affected
 -->
 
+## 2026-12-13: Release 0.5.0 without a new dry run
+
+- **Context:** The changes since 0.4.0 (PRs #4, #5, #7 and the `/to-slides` commits: video gaps reach the reviews, quiz answer marks, input timing, slides that show instead of list, quiz answers at random positions, the walkthrough takes the quizzes) came from the live run of the opencampus.sh course “Introduction to Data Science and Machine Learning” (sessions 5–7). The latest dry run in `SIGNALS.md` is from 2026-11-23.
+- **Decision:** Release as 0.5.0 without a new dry run (maintainer, 2026-12-13).
+- **Reason:** Each change was used in that course's real units before or while it was written into the skills (week 7 on 2026-12-13: quiz with reordered letters, walkthrough with the quiz step, review, deck); the structural checks pass.
+- **Alternatives:** a recorded dry run on the example course first.
+- **Canvas:** block 6 (checks)
+
 ## 2026-11-30: Release 0.4.0 without a new dry run
 
 - **Context:** The changes since 0.3.0 (PRs #1–#3: timing, video transcripts, deck timing script, Forms link check, video notes, new terms, fresh contexts) came from the live run of the opencampus.sh course “Introduction to Data Science and Machine Learning” (sessions 3–5). The latest dry run in `SIGNALS.md` is from 2026-11-23, older than these changes.
